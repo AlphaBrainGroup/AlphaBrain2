@@ -1,0 +1,9 @@
+checkpoint: ~/checkpoints/robocasa
+runtime: ~/.roboscope/benchmarks/robocasa365
+output_dir: ~/alphabrain-runs/robocasa
+suite: target50
+eval_mode: strict
+threads: 4
+seed: 0
+replicas: 4
+concurrency: 4

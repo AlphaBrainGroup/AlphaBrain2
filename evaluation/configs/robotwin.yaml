@@ -1,0 +1,11 @@
+checkpoint: ~/checkpoints/robotwin
+runtime: ~/.roboscope/benchmarks/robotwin
+output_dir: ~/alphabrain-runs/robotwin
+suite: demo_clean
+eval_mode: fast
+threads: 4
+seed: 0
+replicas: 4
+concurrency:
+  demo_clean: 64
+  demo_randomized: 8

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alphabrain"
+version = "2.0.0"
+description = "AlphaBrain 2.0 vision-language-action inference"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = [
+    "torch==2.8.0",
+    "torchvision==0.23.0",
+    "transformers==5.19.0",
+    "diffusers==0.39.0",
+    "accelerate==1.5.2",
+    "safetensors==0.8.0",
+    "numpy==1.26.4",
+    "scipy==1.16.2",
+    "pillow==12.3.0",
+    "tokenizers==0.23.3",
+    "huggingface-hub==1.33.0",
+    "einops==0.8.2",
+]
+
+[project.optional-dependencies]
+eval = ["roboscope-kit==0.15.0", "PyYAML>=6"]
+
+[tool.setuptools.packages.find]
+include = ["alphabrain*"]

@@ -1,0 +1,8 @@
+checkpoint: ~/checkpoints/libero
+runtime: ~/.roboscope/benchmarks/libero
+output_dir: ~/alphabrain-runs/libero
+eval_mode: strict
+threads: 4
+seed: 7
+replicas: 1
+concurrency: 1

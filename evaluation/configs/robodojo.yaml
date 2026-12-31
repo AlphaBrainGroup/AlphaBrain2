@@ -1,0 +1,10 @@
+checkpoint: ~/checkpoints/robodojo
+runtime: ~/.roboscope/benchmarks/robodojo
+output_dir: ~/alphabrain-runs/robodojo
+suite: arx_x5
+eval_mode: fast
+threads: 4
+seed: 0
+replicas: 4
+concurrency: 4
+envs_per_worker: 2

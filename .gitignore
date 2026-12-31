@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Model checkpoints
+checkpoints/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# Datasets
+datasets/
+*.hdf5
+*.h5
+*.parquet
+
+# Evaluation and experiment outputs
+/outputs/
+/results/
+/logs/
+/runs/
+/artifacts/
+/alphabrain-runs/
+wandb/
+*.log
+
+# Cache and temporary files
+.cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.tmp
+
+# Local configurations
+*.local.yaml
+*.local.yml
+*.local.json
+
+# Credentials
+*.pem
+*.key
+.netrc
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
