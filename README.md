@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://alphabrain2.ai2robotics.com/"><img src="https://img.shields.io/badge/Technical-Report-red?style=plastic" alt="Technical Report"></a>
-  <a href="https://huggingface.co/AlphaBrain2/"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Model-HuggingFace-yellow?style=plastic" alt="Model: Hugging Face"></a>
+  <a href="https://huggingface.co/collections/AI2Robotics-XLab/alphabrain-20-6b371751127ebc96c6fd5b67"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Model-HuggingFace-yellow?style=plastic" alt="Model: Hugging Face"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-green?style=plastic" alt="License: Apache-2.0"></a>
 </p>
 
@@ -102,7 +102,7 @@ RoboTwin uses PyTorch SDPA. The other benchmarks use FlashAttention 2 when insta
 
 | Benchmark | Checkpoint |
 | :--- | :--- |
-| RoboTwin 2.0 | [🤗 Hugging Face](https://huggingface.co/AlphaBrain2/AlphaBrain-2.0-RoboTwin-preview) |
+| RoboTwin 2.0 | [🤗 Hugging Face](https://huggingface.co/AI2Robotics-XLab/AlphaBrain-2.0-RoboTwin-preview) |
 | LIBERO | Coming Soon |
 | RoboCasa365 | Coming Soon |
 | RoboDojo | Coming Soon |
